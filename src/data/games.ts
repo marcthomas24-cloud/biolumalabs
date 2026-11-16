@@ -128,7 +128,7 @@ export const GAMES: Game[] = [
 		accent: "#12a594",
 		playUrl: "https://play.biolumalabs.com/",
 		googlePlay: "https://play.google.com/store/apps/details?id=com.biolumalabs.axolotlodyssey",
-		appStore: "",
+		appStore: "https://apps.apple.com/us/app/axolotl-odyssey/id6819019013",
 		trailer: {
 			id: "k4TxM0mbWEU",
 			title: "Axolotl Odyssey trailer",

@@ -59,6 +59,11 @@ const { game: g, lead = false } = Astro.props;
 					Google Play<span class="sr-only">: get {g.name}</span>
 				</a>
 			)}
+			{g.appStore && (
+				<a class="btn btn--small btn--ghost" href={g.appStore} rel="noopener">
+					App Store<span class="sr-only">: get {g.name}</span>
+				</a>
+			)}
 			{!g.googlePlay && g.playUrl && (
 				<a class="btn btn--small btn--ghost" href={g.playUrl}>
 					Play now<span class="sr-only">: {g.name} in your browser</span>
